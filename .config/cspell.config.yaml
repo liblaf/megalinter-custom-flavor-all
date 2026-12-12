@@ -20,9 +20,10 @@ words:
   - elif
   - golangci
   - liblaf
-  - mkdocs
+  - luacheck
   - nvuillam
   - pipx
   - rumdl
   - shfmt
+  - stylua
   - zizmor
