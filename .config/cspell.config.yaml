@@ -16,7 +16,9 @@ words:
   - liblaf
   - luacheck
   - nvuillam
+  - pipx
   - pytest
+  - relock
   - rumdl
   - shfmt
   - stylua

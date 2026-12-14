@@ -21,7 +21,6 @@ It is built from official MegaLinter images, but is maintained on [liblaf/megali
 - [C_CLANG_FORMAT](https://megalinter.io/latest/descriptors/c_clang_format/)
 - [C_CPPCHECK](https://megalinter.io/latest/descriptors/c_cppcheck/)
 - [C_CPPLINT](https://megalinter.io/latest/descriptors/c_cpplint/)
-- [EDITORCONFIG_EDITORCONFIG_CHECKER](https://megalinter.io/latest/descriptors/editorconfig_editorconfig_checker/)
 - [ENV_DOTENV_LINTER](https://megalinter.io/latest/descriptors/env_dotenv_linter/)
 - [GO_GOLANGCI_LINT](https://megalinter.io/latest/descriptors/go_golangci_lint/)
 - [JAVASCRIPT_BIOME](https://megalinter.io/latest/descriptors/javascript_biome/)
