@@ -9,11 +9,16 @@ workflows:
         - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
         - 'docker/login-action@dbcb813823bdd20940b903addbd779551569679f'
         - 'oxsecurity/megalinter@main'
+    '.github/workflows/shared-copier-update.yaml':
+        - 'actions/checkout@v7'
+        - 'actions/create-github-app-token@v3'
+        - 'peter-evans/create-pull-request@v8'
     '.github/workflows/shared-mega-linter.yaml':
         - 'actions/checkout@v7'
+        - 'actions/create-github-app-token@v3'
         - 'actions/upload-artifact@v7'
-        - 'autofix-ci/action@v1'
         - 'liblaf/megalinter-custom-flavor-all@main'
+        - 'peter-evans/create-pull-request@v8'
 dependencies:
     'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1':
         ref: 'v7.0.1'
@@ -25,6 +30,11 @@ dependencies:
         commit: 'sha1-3d3c42e5aac5ba805825da76410c181273ba90b1'
         owner_id: 44036562
         repo_id: 197814629
+    'actions/create-github-app-token@v3':
+        ref: 'v3'
+        commit: 'sha1-f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc'
+        owner_id: 44036562
+        repo_id: 642580244
     'actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9':
         ref: 'v7.0.2'
         commit: 'sha1-cf430e030ddbb5b0abf93d22962f4752f3646cd9'
@@ -35,11 +45,6 @@ dependencies:
         commit: 'sha1-cf430e030ddbb5b0abf93d22962f4752f3646cd9'
         owner_id: 44036562
         repo_id: 192625955
-    'autofix-ci/action@v1':
-        ref: 'v1'
-        commit: 'sha1-c5b2d67aa2274e7b5a18224e8171550871fc7e4a'
-        owner_id: 114818642
-        repo_id: 544055925
     'docker/login-action@dbcb813823bdd20940b903addbd779551569679f':
         ref: 'v4.6.0'
         commit: 'sha1-dbcb813823bdd20940b903addbd779551569679f'
@@ -47,13 +52,18 @@ dependencies:
         repo_id: 287743349
     'liblaf/megalinter-custom-flavor-all@main':
         ref: 'main'
-        commit: 'sha1-5a088c8ed7daefeaf5a5c360c6f9fec016da865a'
+        commit: 'sha1-b61f1b755c6daa7b1daa1af29c2d9d7f5162db0b'
         owner_id: 30631553
         repo_id: 1195920831
     'oxsecurity/megalinter@main':
         ref: 'main'
-        commit: 'sha1-8d453358981317399e025e4619a3572db1fc4675'
+        commit: 'sha1-9dace92d0a36537bbd1ad58bb58ffd511773f398'
         owner_id: 89921661
         repo_id: 304830226
         uses:
             - 'actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9'
+    'peter-evans/create-pull-request@v8':
+        ref: 'v8'
+        commit: 'sha1-197560e40247a4a511e4a792e6dbcfbcabd37b03'
+        owner_id: 18365890
+        repo_id: 197176365
