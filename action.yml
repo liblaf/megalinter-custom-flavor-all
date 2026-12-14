@@ -8,7 +8,7 @@ outputs:
 runs:
   using: "docker"
   # You can manually update the Docker image version here, or use the latest tag
-  image: "docker://ghcr.io/liblaf/megalinter-custom-flavor-all/megalinter-custom-flavor:latest"
+  image: "docker://ghcr.io/liblaf/megalinter-custom-flavor-all/megalinter-custom-flavor:latest@sha256:68e72d1dbb254a2d2fe3976b84b10ce21312b9375b78963fe572f9c8a169eb97"
 branding:
   icon: "check"
   color: "green"
