@@ -47,7 +47,7 @@ dependencies:
         repo_id: 287743349
     'liblaf/megalinter-custom-flavor-all@main':
         ref: 'main'
-        commit: 'sha1-dfdc9ebb1221d2657409e4b61a1491aa4976730c'
+        commit: 'sha1-5a088c8ed7daefeaf5a5c360c6f9fec016da865a'
         owner_id: 30631553
         repo_id: 1195920831
     'oxsecurity/megalinter@main':
