@@ -9,10 +9,8 @@ maxFileSize: 500KB
 useGitignore: true
 words:
   - chktex
-  - cppcheck
   - dotenv
   - elif
-  - golangci
   - liblaf
   - luacheck
   - nvuillam
@@ -20,6 +18,5 @@ words:
   - pytest
   - relock
   - rumdl
-  - shfmt
   - stylua
   - zizmor
